@@ -1,0 +1,30 @@
+{
+  "compilerOptions": {
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "strict": true,
+
+    "ignoreDeprecations": "6.0",
+
+    "target": "Esnext",
+    "module": "nodenext",
+    "moduleResolution": "nodenext",
+
+    "rootDir": "./src",
+    "outDir": "./build",
+
+    "baseUrl": "./src",
+    "paths": {
+      "#settings/*": ["./settings/*"],
+      "#utils/*": ["./utils/*"],
+      "#services/*": ["./services/*"],
+      "#middlewares/*": ["./middlewares/*"],
+      "#types/*": ["./types/*"],
+      "#database/*": ["./database/index.ts"],
+      "#schemas/*": ["./database/schemas/*"]
+    }
+  },
+  "include": ["src"],
+  "exclude": ["node_modules"]
+}
